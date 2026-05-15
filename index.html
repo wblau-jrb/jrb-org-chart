@@ -1,0 +1,363 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Jones Road Beauty — Marketing Org Chart</title>
+<style>
+  body {
+    font-family: Georgia, 'Times New Roman', serif;
+    background: #faf8f5;
+    margin: 0;
+    padding: 32px 24px;
+    color: #1a1a1a;
+  }
+  .container {
+    max-width: 820px;
+    margin: 0 auto;
+  }
+  .header {
+    border-top: 5px solid #4a1a1a;
+    padding-top: 18px;
+    text-align: center;
+    margin-bottom: 32px;
+  }
+  .header h1 {
+    font-size: 24px;
+    margin: 0 0 4px 0;
+    font-weight: 700;
+  }
+  .header p {
+    font-size: 13px;
+    color: #6b6b6b;
+    font-style: italic;
+    margin: 0;
+  }
+
+  /* CEO at top, centered */
+  .ceo-wrap {
+    display: flex;
+    justify-content: center;
+    margin-bottom: 28px;
+  }
+  .ceo-card {
+    background: #fff;
+    border: 2px solid #4a1a1a;
+    border-radius: 4px;
+    padding: 10px 20px;
+    text-align: center;
+    min-width: 220px;
+  }
+  .ceo-card .name {
+    font-size: 15px;
+    font-weight: 700;
+    color: #1a1a1a;
+  }
+  .ceo-card .title {
+    font-size: 12px;
+    color: #6b6b6b;
+    font-style: italic;
+    margin-top: 2px;
+  }
+
+  /* Each director section */
+  .director-section {
+    margin-bottom: 24px;
+    background: #fff;
+    border: 1px solid #d4cfc4;
+    border-left: 4px solid #4a1a1a;
+    border-radius: 4px;
+    padding: 14px 18px;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.04);
+  }
+  .director-section.no-reports {
+    border-left: 4px solid #b8b1a3;
+  }
+  .director-header {
+    display: flex;
+    align-items: baseline;
+    gap: 12px;
+    flex-wrap: wrap;
+    margin-bottom: 0;
+  }
+  .director-header.has-reports {
+    margin-bottom: 12px;
+    padding-bottom: 10px;
+    border-bottom: 1px solid #ede9e0;
+  }
+  .director-name {
+    font-size: 16px;
+    font-weight: 700;
+    color: #1a1a1a;
+  }
+  .director-title {
+    font-size: 12px;
+    color: #6b6b6b;
+    font-style: italic;
+  }
+
+  /* Reports grid */
+  .reports-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 8px;
+  }
+  .report {
+    background: #faf8f5;
+    border: 1px solid #ede9e0;
+    border-radius: 3px;
+    padding: 8px 10px;
+  }
+  .report .r-name {
+    font-size: 13px;
+    font-weight: 700;
+    color: #1a1a1a;
+    line-height: 1.2;
+  }
+  .report .r-title {
+    font-size: 11px;
+    color: #6b6b6b;
+    font-style: italic;
+    margin-top: 2px;
+    line-height: 1.3;
+  }
+
+  /* Sub-reports (nested under a manager) */
+  .report.has-subs {
+    grid-column: 1 / -1;
+    background: #fff;
+    border: 1px solid #d4cfc4;
+  }
+  .sub-header {
+    display: flex;
+    align-items: baseline;
+    gap: 10px;
+    flex-wrap: wrap;
+  }
+  .subs-grid {
+    margin-top: 8px;
+    padding-top: 8px;
+    border-top: 1px dashed #d4cfc4;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 6px;
+  }
+  .sub-report {
+    background: #faf8f5;
+    border: 1px solid #ede9e0;
+    border-radius: 3px;
+    padding: 6px 9px;
+  }
+  .sub-report .r-name {
+    font-size: 12px;
+    font-weight: 700;
+    color: #1a1a1a;
+    line-height: 1.2;
+  }
+  .sub-report .r-title {
+    font-size: 10px;
+    color: #6b6b6b;
+    font-style: italic;
+    margin-top: 1px;
+    line-height: 1.3;
+  }
+
+  @media print {
+    body { background: #fff; padding: 16px; }
+  }
+</style>
+</head>
+<body>
+<div class="container">
+
+  <div class="header">
+    <h1>Jones Road Beauty</h1>
+    <p>Marketing Team Organization</p>
+  </div>
+
+  <!-- CEO -->
+  <div class="ceo-wrap">
+    <div class="ceo-card">
+      <div class="name">Cody Plofker</div>
+      <div class="title">Chief Executive Officer</div>
+    </div>
+  </div>
+
+  <!-- Erin Silverman -->
+  <div class="director-section">
+    <div class="director-header has-reports">
+      <span class="director-name">Erin Silverman</span>
+      <span class="director-title">Creative Director</span>
+    </div>
+    <div class="reports-grid">
+      <div class="report">
+        <div class="r-name">Cameron Falco</div>
+        <div class="r-title">Video Editor</div>
+      </div>
+      <div class="report">
+        <div class="r-name">Emma Silverman</div>
+        <div class="r-title">Sr. Videographer/Photographer</div>
+      </div>
+      <div class="report">
+        <div class="r-name">Sol Caiafa</div>
+        <div class="r-title">Graphic Designer</div>
+      </div>
+      <div class="report">
+        <div class="r-name">Tania Salazar</div>
+        <div class="r-title">Graphic Designer</div>
+      </div>
+      <div class="report">
+        <div class="r-name">Tim Benavidez</div>
+        <div class="r-title">Paid Social Graphic Designer</div>
+      </div>
+      <div class="report">
+        <div class="r-name">Samara Arbor</div>
+        <div class="r-title">Freelance Art Director</div>
+      </div>
+      <div class="report">
+        <div class="r-name">Zoey Silva</div>
+        <div class="r-title">Part-Time UX Designer</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Whitney Blau -->
+  <div class="director-section">
+    <div class="director-header has-reports">
+      <span class="director-name">Whitney Blau</span>
+      <span class="director-title">Sr. Director, Growth &amp; eCommerce</span>
+    </div>
+    <div class="reports-grid">
+      <div class="report">
+        <div class="r-name">Rebecca Dantas</div>
+        <div class="r-title">Ecommerce Manager</div>
+      </div>
+      <div class="report">
+        <div class="r-name">Agustina Escudero</div>
+        <div class="r-title">Creative Strategist</div>
+      </div>
+      <div class="report">
+        <div class="r-name">Monique Charles</div>
+        <div class="r-title">Creative Strategist</div>
+      </div>
+
+      <!-- Sam Brady + nested -->
+      <div class="report has-subs">
+        <div class="sub-header">
+          <span class="r-name">Sam Brady</span>
+          <span class="r-title">Growth Marketing Manager</span>
+        </div>
+        <div class="subs-grid">
+          <div class="sub-report">
+            <div class="r-name">Huzaifa Rauf</div>
+            <div class="r-title">Growth Marketing Paid Social Specialist</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Alma Medina + nested -->
+      <div class="report has-subs">
+        <div class="sub-header">
+          <span class="r-name">Alma Medina</span>
+          <span class="r-title">Sr. Manager, Retention Marketing</span>
+        </div>
+        <div class="subs-grid">
+          <div class="sub-report">
+            <div class="r-name">Agustina Marchese</div>
+            <div class="r-title">Retention Manager</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Berenice Laciar + nested -->
+      <div class="report has-subs">
+        <div class="sub-header">
+          <span class="r-name">Berenice Laciar</span>
+          <span class="r-title">Lead Paid Social Video Editor</span>
+        </div>
+        <div class="subs-grid">
+          <div class="sub-report">
+            <div class="r-name">Amira Laciar</div>
+            <div class="r-title">Paid Social Video Editor</div>
+          </div>
+          <div class="sub-report">
+            <div class="r-name">Daniela Montenegro</div>
+            <div class="r-title">Paid Social Video Editor</div>
+          </div>
+          <div class="sub-report">
+            <div class="r-name">Fiorella Mazzella</div>
+            <div class="r-title">Paid Social Video Editor</div>
+          </div>
+          <div class="sub-report">
+            <div class="r-name">Franco Vetere</div>
+            <div class="r-title">Paid Social Video Editor</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Payal Plofker -->
+  <div class="director-section">
+    <div class="director-header has-reports">
+      <span class="director-name">Payal Plofker</span>
+      <span class="director-title">Sr. Director, Brand Marketing</span>
+    </div>
+    <div class="reports-grid">
+      <div class="report">
+        <div class="r-name">Tiffany Luk</div>
+        <div class="r-title">Sr. Manager, Social Media</div>
+      </div>
+      <div class="report">
+        <div class="r-name">Samantha O'Hara</div>
+        <div class="r-title">Sr. Copywriter</div>
+      </div>
+
+      <!-- Genevieve + nested -->
+      <div class="report has-subs">
+        <div class="sub-header">
+          <span class="r-name">Genevieve Outwater</span>
+          <span class="r-title">Dir., Marketing &amp; Creative Ops</span>
+        </div>
+        <div class="subs-grid">
+          <div class="sub-report">
+            <div class="r-name">Carly Steakin</div>
+            <div class="r-title">Marketing Operations Manager</div>
+          </div>
+          <div class="sub-report">
+            <div class="r-name">Ali Wilson</div>
+            <div class="r-title">Marketing Coordinator</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Sarah Summerlin -->
+  <div class="director-section">
+    <div class="director-header has-reports">
+      <span class="director-name">Sarah Summerlin</span>
+      <span class="director-title">Director, Influencer &amp; Affiliate Marketing</span>
+    </div>
+    <div class="reports-grid">
+      <div class="report">
+        <div class="r-name">Virginia Reyes Aviles</div>
+        <div class="r-title">TikTok Shop Manager</div>
+      </div>
+      <div class="report">
+        <div class="r-name">Isabella Munoz</div>
+        <div class="r-title">Influencer Coordinator</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Jessica McClintock -->
+  <div class="director-section no-reports">
+    <div class="director-header">
+      <span class="director-name">Jessica McClintock</span>
+      <span class="director-title">Director, Retail &amp; Experiential Marketing</span>
+    </div>
+  </div>
+
+</div>
+</body>
+</html>
